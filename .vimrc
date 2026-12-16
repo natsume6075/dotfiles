@@ -3,7 +3,6 @@
 "   plugin も使わない。
 
 filetype plugin indent on
-colorscheme desert
 
 set backspace=indent,eol,start
 set scrolloff=2
