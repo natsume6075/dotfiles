@@ -37,3 +37,6 @@ if &term !~# '^linux'
   let &t_EI = "\e[2 q"
   let &t_te = &t_te . "\e[0 q"
 endif
+
+" Treat DEL (^?) as Backspace; some terminals send it for Ctrl-H.
+let &t_kb = "\x7f"
